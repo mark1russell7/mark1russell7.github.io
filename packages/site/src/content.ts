@@ -781,6 +781,18 @@ export const curated: readonly Site[] = [
     focus: ".lead",
     repo: `${github}/cartography`,
   },
+  {
+    kind: "site",
+    id: "backup",
+    name: "backup",
+    path: "/backup/",
+    tagline: "Backups that store each blob by the hash of its bytes",
+    blurb: "The id of each blob is the SHA-256 of its bytes, so a file that does not change is stored one time. A snapshot of a folder is a manifest of blob ids, sizes and times. A seal encrypts each blob with AES-256-GCM and a key that the caller gives. The package replicates a store to a second store, and the verify check finds each entry that has no bytes or a wrong hash. The core is written, and it is not on npm yet.",
+    hue: "#3E7CB1",
+    tier: 2,
+    focus: ".lead",
+    repo: `${github}/backup`,
+  },
 ];
 
 /**
