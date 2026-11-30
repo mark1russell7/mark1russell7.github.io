@@ -168,7 +168,7 @@ importers:
     devDependencies:
       '@mark1russell7/conventions':
         specifier: ^0.57.0
-        version: 0.57.0
+        version: 0.57.5
       '@mark1russell7/cue':
         specifier: ^2.1.1
         version: 2.1.4
@@ -202,10 +202,10 @@ importers:
         version: 2.1.4
       '@mark1russell7/rigor-bench':
         specifier: ^0.3.1
-        version: 0.3.21(esbuild@0.28.2)
+        version: 0.3.22(esbuild@0.28.2)
       '@mark1russell7/text':
-        specifier: ^0.0.27
-        version: 0.0.27
+        specifier: ^0.0.28
+        version: 0.0.28
       '@types/node':
         specifier: ^26.6.4
         version: 26.6.6
@@ -609,8 +609,8 @@ packages:
     resolution: {integrity: sha512-gUZF7TJ4cQRvh4V3jQNSIzRNzMpGcI8u9MdfGbrR7rE7pkiOB+xbM45b3EWwK0YXu2FQpDEHUx/JjIQIMDOIXg==}
     engines: {node: '>=22'}
 
-  '@mark1russell7/conventions@0.57.0':
-    resolution: {integrity: sha512-fhromWe1teUEXQLmWQzHFh4vDc5GgbrkkOW2J5z9OjmhoP7cZOYWawWnAValNLSHNVcqtO2rZ1WLbZiDQ8uiTg==}
+  '@mark1russell7/conventions@0.57.5':
+    resolution: {integrity: sha512-gM1fGPX9I2x1E92qmNSwtRQF50CQQIyVu38maXfH6FBQQWxAzKHyEVKQLhWvFSEsRrpywi777yw+UmFcKIpqYQ==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -623,8 +623,8 @@ packages:
     resolution: {integrity: sha512-oW5FtKnNhK9DrpraHSkeFr2XQkGFOihc2smAkoyrFbee8gJUgObmv6DxYSvq1fn8HRjFrbBQl710PrUWLdyojQ==}
     engines: {node: '>=22'}
 
-  '@mark1russell7/rigor-bench@0.3.21':
-    resolution: {integrity: sha512-YseK9rMjevJtsxUZq9Sf9/zjddBB48cc5ow2kEW0KbJDkTuc0G9Nrl+8h+48r2DOBXSCYm62teiWIW88Tls8Vw==}
+  '@mark1russell7/rigor-bench@0.3.22':
+    resolution: {integrity: sha512-fwLNOcU9yGK569GYYdsFgZXFuQnghnDAPRJUFsyxM3kdQOiZdiTwEjRGYU/Cde2jd+jrJFxJrLG9oAh8nKt17w==}
     engines: {node: '>=22'}
     hasBin: true
     peerDependencies:
@@ -655,8 +655,8 @@ packages:
     resolution: {integrity: sha512-Y0ZNBrHHeIo9LPJc0dWJrhjQUoK+PQHgotitEaJo3J6xppYPIBqJ0AXQBHjzpdoL7xUWYCqriFNe+WA/4S15KQ==}
     engines: {node: '>=22.12'}
 
-  '@mark1russell7/text@0.0.27':
-    resolution: {integrity: sha512-eHG+8jEF0tIgmTtPSawLCLJJLwPOtaI+3g8FnTDTU0LITCfzl0fiDcqcmqDvvK4qVWZNkLrFosYc/w9TWTB6iA==}
+  '@mark1russell7/text@0.0.28':
+    resolution: {integrity: sha512-U8yHa7xHpvb//aLjTyowHF4hksms/VKGyDKsyj+2sQcmFZWEUfluUilbhVsj7TxruMb/yv8tp65TtU8ZFAWgbw==}
     engines: {node: '>=22.12'}
 
   '@napi-rs/wasm-runtime@1.2.6':
@@ -1611,7 +1611,7 @@ snapshots:
 
   '@mark1russell7/code-shape@0.0.2': {}
 
-  '@mark1russell7/conventions@0.57.0':
+  '@mark1russell7/conventions@0.57.5':
     dependencies:
       '@mark1russell7/code-shape': 0.0.2
       '@mark1russell7/text': 0.0.21
@@ -1621,11 +1621,11 @@ snapshots:
 
   '@mark1russell7/files@0.0.9': {}
 
-  '@mark1russell7/rigor-bench@0.3.21(esbuild@0.28.2)':
+  '@mark1russell7/rigor-bench@0.3.22(esbuild@0.28.2)':
     dependencies:
       '@mark1russell7/rigor-generators': 0.2.9
       '@mark1russell7/rigor-statistics': 0.2.36
-      '@mark1russell7/text': 0.0.27
+      '@mark1russell7/text': 0.0.28
     optionalDependencies:
       esbuild: 0.28.2
 
@@ -1646,7 +1646,7 @@ snapshots:
 
   '@mark1russell7/text@0.0.21': {}
 
-  '@mark1russell7/text@0.0.27': {}
+  '@mark1russell7/text@0.0.28': {}
 
   '@napi-rs/wasm-runtime@1.2.6(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@2.0.0-beta.2)':
     dependencies:
