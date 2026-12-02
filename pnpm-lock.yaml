@@ -186,8 +186,8 @@ importers:
   .:
     devDependencies:
       '@mark1russell7/conventions':
-        specifier: ^0.59.1
-        version: 0.59.2
+        specifier: ^0.60.0
+        version: 0.60.0
       '@mark1russell7/cue':
         specifier: ^2.1.1
         version: 2.1.5
@@ -196,7 +196,7 @@ importers:
         version: 0.9.0
       '@mark1russell7/template-cli':
         specifier: ^0.1.2
-        version: 0.1.14
+        version: 0.1.15
       '@vitest/coverage-v8':
         specifier: ^5.0.3
         version: 5.1.2(vitest@5.1.2)
@@ -619,8 +619,8 @@ packages:
     resolution: {integrity: sha512-gUZF7TJ4cQRvh4V3jQNSIzRNzMpGcI8u9MdfGbrR7rE7pkiOB+xbM45b3EWwK0YXu2FQpDEHUx/JjIQIMDOIXg==}
     engines: {node: '>=22'}
 
-  '@mark1russell7/conventions@0.59.2':
-    resolution: {integrity: sha512-bifsEeUIL6bCoVywwT7Nkfu1fd6iX9/F+xMNqPdDh+w32CqJG/hXO40n6yUA+2PjMV5rUpoYw65mDsbtHdJDJw==}
+  '@mark1russell7/conventions@0.60.0':
+    resolution: {integrity: sha512-737tvELBXguXTBb+yhLZ9YNfeH+rEbHgi3qawBbhWC5aeQ4HvN5bDBVzl+Fy28kjwmjH70zMF0OzQ2kh/yBSOA==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -656,8 +656,8 @@ packages:
     engines: {node: '>=22'}
     hasBin: true
 
-  '@mark1russell7/template-cli@0.1.14':
-    resolution: {integrity: sha512-IPmnbXKn8BWF3wPZx/qTModz5+HRdZ7On1WxePUBcsi2xbyvxlX/u9JDOUKZshz0nkzOTSWu0w7tLmER1wioEA==}
+  '@mark1russell7/template-cli@0.1.15':
+    resolution: {integrity: sha512-7OLktkqEkdnCQq/MkxVwZ87Ioni5xqPDNJicZApgRabQAjP0ZGeHR1o+cJWh01NEi92P+ia0rybLEsS2y2H7UA==}
     engines: {node: '>=22.12'}
     hasBin: true
 
@@ -1539,7 +1539,7 @@ snapshots:
 
   '@mark1russell7/code-shape@0.0.2': {}
 
-  '@mark1russell7/conventions@0.59.2':
+  '@mark1russell7/conventions@0.60.0':
     dependencies:
       '@mark1russell7/code-shape': 0.0.2
       '@mark1russell7/text': 0.0.28
@@ -1568,7 +1568,7 @@ snapshots:
       '@mark1russell7/files': 0.0.9
       typescript: 6.0.3
 
-  '@mark1russell7/template-cli@0.1.14':
+  '@mark1russell7/template-cli@0.1.15':
     dependencies:
       '@clack/prompts': 1.8.1
 
