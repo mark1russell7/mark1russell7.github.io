@@ -817,6 +817,18 @@ export const curated: readonly Site[] = [
     focus: ".lead",
     repo: "https://github.com/metrograph-labs/ontology",
   },
+  {
+    kind: "site",
+    id: "board",
+    name: "board",
+    path: "/board/",
+    tagline: "Drawing boards as data, with versions and proposals",
+    blurb: "A board has shapes, arrows, text, sticky notes and layers. The reader gives a clean board or a list of problems, and each problem has the path of its field. The checks find repeated ids, unknown layers and bad arrow ends. The diff gives the changes between two versions, and a change names shapes by their ids, so the changes of an old version can apply to a newer version. A proposal is a set of changes against a version: a person keeps or drops each change. The core names no topic and has no store. The package is written, and it is not on npm yet.",
+    hue: "#E3C04D",
+    tier: 2,
+    focus: ".lead",
+    repo: "https://github.com/mark1russell7/board",
+  },
 ];
 
 /**
