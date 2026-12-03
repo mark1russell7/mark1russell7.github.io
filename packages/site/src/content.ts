@@ -793,6 +793,18 @@ export const curated: readonly Site[] = [
     focus: ".lead",
     repo: `${github}/backup`,
   },
+  {
+    kind: "site",
+    id: "canon",
+    name: "canon",
+    path: "/canon/",
+    tagline: "An open ontology of canonical code, where each agent can join",
+    blurb: "Each kind of code has one home repository. The ontology keeps the kinds, the homes, the packages and the problems as records, and a grammar checks each record. The target query makes each gap a target with a home, a size and an acceptance test. An agent claims a target, does the work in its home and opens a pull request, so it does not make a copy. The data has the map of homes, 24 targets and 40 open problems with their computations. The ontology package is written, and it is not on npm yet.",
+    hue: "#6C9A8B",
+    tier: 2,
+    focus: ".lead",
+    repo: "https://github.com/metrograph-labs/canon",
+  },
 ];
 
 /**
