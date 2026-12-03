@@ -793,6 +793,18 @@ export const curated: readonly Site[] = [
     focus: ".lead",
     repo: `${github}/backup`,
   },
+  {
+    kind: "site",
+    id: "board",
+    name: "board",
+    path: "/board/",
+    tagline: "Drawing boards as data, with versions and proposals",
+    blurb: "A board is a JSON document of shapes, arrows, text, sticky notes and layers. The order of the shapes is the paint order, and an arrow joins two shapes or two free points. The reader gives a clean board, or a list of problems with the path of each field. Two versions of a board give a list of changes that name the shapes by their ids, so a proposal can apply to a newer version. A person keeps or drops each change of a proposal. The core is written, and it is not on npm yet.",
+    hue: "#5A9BD5",
+    tier: 2,
+    focus: ".lead",
+    repo: `${github}/board`,
+  },
 ];
 
 /**
