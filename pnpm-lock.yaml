@@ -186,17 +186,17 @@ importers:
   .:
     devDependencies:
       '@mark1russell7/conventions':
-        specifier: ^0.62.3
-        version: 0.62.3
+        specifier: ^0.65.1
+        version: 0.65.1
       '@mark1russell7/cue':
         specifier: ^2.1.1
         version: 2.1.5
       '@mark1russell7/ste-lint':
-        specifier: ^0.9.0
-        version: 0.9.0
+        specifier: ^0.11.0
+        version: 0.11.0
       '@mark1russell7/template-cli':
         specifier: ^0.1.2
-        version: 0.1.15
+        version: 0.1.16
       '@vitest/coverage-v8':
         specifier: ^5.0.3
         version: 5.1.2(vitest@5.1.2)
@@ -221,10 +221,10 @@ importers:
         version: 2.1.5
       '@mark1russell7/rigor-bench':
         specifier: ^0.3.1
-        version: 0.3.24(esbuild@0.28.2)
+        version: 0.3.30(esbuild@0.28.2)
       '@mark1russell7/text':
-        specifier: ^0.0.30
-        version: 0.0.30
+        specifier: ^0.0.33
+        version: 0.0.33
       '@types/node':
         specifier: ^26.6.4
         version: 26.6.11
@@ -619,8 +619,8 @@ packages:
     resolution: {integrity: sha512-gUZF7TJ4cQRvh4V3jQNSIzRNzMpGcI8u9MdfGbrR7rE7pkiOB+xbM45b3EWwK0YXu2FQpDEHUx/JjIQIMDOIXg==}
     engines: {node: '>=22'}
 
-  '@mark1russell7/conventions@0.62.3':
-    resolution: {integrity: sha512-DAC+cWqZ3PEOQnCLEEjSvWNV9bNJgg/2ZUreYPOpf5ar9kZxAIuQNVZRAHXHuqdmBUYpBDlqnfY1qBOXkgEVWg==}
+  '@mark1russell7/conventions@0.65.1':
+    resolution: {integrity: sha512-lfDEInEOsuH0Lsd6VrP0sQDITqlhdXOKX7gp2fV75j+LMyRZq6ZRWEjRRlG/gRaSW8YSTvLQ03X8M8kEFsAsVg==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -629,12 +629,12 @@ packages:
     engines: {node: '>=22'}
     hasBin: true
 
-  '@mark1russell7/files@0.0.9':
-    resolution: {integrity: sha512-oW5FtKnNhK9DrpraHSkeFr2XQkGFOihc2smAkoyrFbee8gJUgObmv6DxYSvq1fn8HRjFrbBQl710PrUWLdyojQ==}
+  '@mark1russell7/files@0.0.12':
+    resolution: {integrity: sha512-u/aUPKB5CCJNiEskNRLnF004Yf6ykdcQX0SW9lPBPMsb2BcQNUTslKxLMoXrM2GFf65MvAdlNfV34+4IiRM3fg==}
     engines: {node: '>=22'}
 
-  '@mark1russell7/rigor-bench@0.3.24':
-    resolution: {integrity: sha512-7MQ/7ORl2bpcb2llZKlOV/Yc2i/d2LmxkH0taixMJCpS6ysoAFJKXK1L+tQ2bR9GmmKbcu1e0ofpr0xi1QmLGA==}
+  '@mark1russell7/rigor-bench@0.3.30':
+    resolution: {integrity: sha512-IlIZVS1u3oPDlp2Dm/x+34sWdHAJfy7x1chPFZ16Gg+nACEacxC0RoAc00tFnUsK9Mx1jhSPmpfTwe7+/0ByTw==}
     engines: {node: '>=22'}
     hasBin: true
     peerDependencies:
@@ -651,18 +651,18 @@ packages:
     resolution: {integrity: sha512-u/C8EoqbIQk0lbb79lFaVOL0LzdvTo/T2BoPc+gwfMQsshsZ6dXDiCcyTjMC1CanpZEByV5ocNeaWaiE+z1wtA==}
     engines: {node: '>=22'}
 
-  '@mark1russell7/ste-lint@0.9.0':
-    resolution: {integrity: sha512-6ramsnvDmNTcfxOkmUCLb831Of46huDqH8z33Rk1mhiaWaBP9AE5/U0W+8Os0ozuY5RybKzEIjb5ouxvlyEHyg==}
+  '@mark1russell7/ste-lint@0.11.0':
+    resolution: {integrity: sha512-rn5VROHd9sKjWGBDeAzLmE2RO5Dyl1g5rbU8RgNfH9aGmSgxAxt57cq4nerRcI71dhbh3OgmwjZZevAC3HEWng==}
     engines: {node: '>=22'}
     hasBin: true
 
-  '@mark1russell7/template-cli@0.1.15':
-    resolution: {integrity: sha512-7OLktkqEkdnCQq/MkxVwZ87Ioni5xqPDNJicZApgRabQAjP0ZGeHR1o+cJWh01NEi92P+ia0rybLEsS2y2H7UA==}
+  '@mark1russell7/template-cli@0.1.16':
+    resolution: {integrity: sha512-kb2xlT7NsnXQFHxumrcjdOQ9h2DF1B3EsgaTRj+Jhu065mUj2i6HbzvSY8wTjes6LdEY225PtOX47dZz970d2w==}
     engines: {node: '>=22.12'}
     hasBin: true
 
-  '@mark1russell7/text@0.0.30':
-    resolution: {integrity: sha512-QGryxFTutzBexpnOS/rZFs0fDpTH3XB+Vv+DbN6p87ftvnfNU4NZ/SPY0FXKUYRnoXtvq1mxgYiaCZ7faQaJgA==}
+  '@mark1russell7/text@0.0.33':
+    resolution: {integrity: sha512-784yCnN1oA7XnqfE1k0ZEiXG+MeYvLgS8nP05nZxMBdYqIgaKkOKC7DrSmYduWIZYKpbeg9aPUN126nQNvSnUg==}
     engines: {node: '>=22.12'}
 
   '@oxc-project/types@0.160.0':
@@ -1539,21 +1539,21 @@ snapshots:
 
   '@mark1russell7/code-shape@0.0.2': {}
 
-  '@mark1russell7/conventions@0.62.3':
+  '@mark1russell7/conventions@0.65.1':
     dependencies:
       '@mark1russell7/code-shape': 0.0.2
-      '@mark1russell7/text': 0.0.30
+      '@mark1russell7/text': 0.0.33
       yaml: 2.9.1
 
   '@mark1russell7/cue@2.1.5': {}
 
-  '@mark1russell7/files@0.0.9': {}
+  '@mark1russell7/files@0.0.12': {}
 
-  '@mark1russell7/rigor-bench@0.3.24(esbuild@0.28.2)':
+  '@mark1russell7/rigor-bench@0.3.30(esbuild@0.28.2)':
     dependencies:
       '@mark1russell7/rigor-generators': 0.2.10
       '@mark1russell7/rigor-statistics': 0.2.42
-      '@mark1russell7/text': 0.0.30
+      '@mark1russell7/text': 0.0.33
     optionalDependencies:
       esbuild: 0.28.2
 
@@ -1563,16 +1563,16 @@ snapshots:
     dependencies:
       '@mark1russell7/rigor-generators': 0.2.10
 
-  '@mark1russell7/ste-lint@0.9.0':
+  '@mark1russell7/ste-lint@0.11.0':
     dependencies:
-      '@mark1russell7/files': 0.0.9
+      '@mark1russell7/files': 0.0.12
       typescript: 6.0.3
 
-  '@mark1russell7/template-cli@0.1.15':
+  '@mark1russell7/template-cli@0.1.16':
     dependencies:
       '@clack/prompts': 1.8.1
 
-  '@mark1russell7/text@0.0.30': {}
+  '@mark1russell7/text@0.0.33': {}
 
   '@oxc-project/types@0.160.0': {}
 
