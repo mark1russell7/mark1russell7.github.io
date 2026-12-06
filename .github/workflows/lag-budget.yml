@@ -26,7 +26,7 @@ jobs:
       match: ${{ steps.changes.outputs.match }}
     steps:
       - id: changes
-        uses: mark1russell7/template/.github/actions/changes@8f4aff9559162082835e6fc84728583d033f68d4 # main
+        uses: mark1russell7/template/.github/actions/changes@1c012ca75898046cf806b464c99514d0b2fade3d # main
         with:
           paths: |
             .github/workflows/lag-budget.yml
@@ -50,7 +50,7 @@ jobs:
       - run: pnpm install --frozen-lockfile
       # The action of the template installs Chromium from a cache, with a time limit and a second try.
       - name: Chromium
-        uses: mark1russell7/template/.github/actions/setup-playwright@8f4aff9559162082835e6fc84728583d033f68d4 # main
+        uses: mark1russell7/template/.github/actions/setup-playwright@1c012ca75898046cf806b464c99514d0b2fade3d # main
         with:
           browsers: chromium
           command: pnpm --filter @portfolio/site exec playwright
@@ -91,6 +91,6 @@ jobs:
     timeout-minutes: 10
     permissions: {}
     steps:
-      - uses: mark1russell7/template/.github/actions/gate-summary@8f4aff9559162082835e6fc84728583d033f68d4 # main
+      - uses: mark1russell7/template/.github/actions/gate-summary@1c012ca75898046cf806b464c99514d0b2fade3d # main
         with:
           needs: ${{ toJSON(needs) }}
