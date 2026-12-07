@@ -747,6 +747,18 @@ export const curated: readonly Site[] = [
   },
   {
     kind: "site",
+    id: "scheduler",
+    name: "scheduler",
+    path: "/scheduler/",
+    tagline: "One engine that shares resources between queues of jobs",
+    blurb: "Resources are workers, tokens, CI minutes and memory. Queues make a tree with a share for each queue. Each job has a size, needs and dependencies. Policies are data, and one pure tick picks the next jobs. A simulator runs the dependency graph many times and gives the value curve with bands. The first package is not written yet.",
+    hue: "#7FA7C9",
+    tier: 2,
+    focus: ".lead",
+    repo: `${github}/scheduler`,
+  },
+  {
+    kind: "site",
     id: "guidebook",
     name: "guidebook",
     path: "/guidebook/",
