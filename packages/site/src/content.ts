@@ -805,6 +805,18 @@ export const curated: readonly Site[] = [
     focus: ".lead",
     repo: "https://github.com/metrograph-labs/canon",
   },
+  {
+    kind: "site",
+    id: "ontology",
+    name: "ontology",
+    path: "/ontology/",
+    tagline: "A grammar of kinds and relations, with claims under conditions",
+    blurb: "The package gives a grammar of kinds and relations, a registry of the kinds and a spine that links them. A claim is true only under its conditions, and the package keeps each condition with the claim. From the kinds, the codegen writes the tables of SQLite and DuckDB and a JSON Schema, and a drift test finds each table that does not agree with its kind. The core names no topic: each topic is an add-on with its kinds. Amounts with units come from quantity. canon plans to move its records to this engine. The package is written, and it is not on npm yet.",
+    hue: "#8B6C9A",
+    tier: 2,
+    focus: ".lead",
+    repo: "https://github.com/metrograph-labs/ontology",
+  },
 ];
 
 /**
