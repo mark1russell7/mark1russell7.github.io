@@ -1,26 +1,14 @@
 import { type ReactElement, useCallback, useEffect, useState } from "react";
 import { Board } from "./board/Board.tsx";
 import { type ConceptId, type ConceptProps, concepts } from "./concept.ts";
-import { firstView, itemById, items, links, picked, sites } from "./content.ts";
+import { firstView, items, links, picked, sites } from "./content.ts";
 import { Expanded, type Origin } from "./expand.tsx";
 import { useReducedMotion } from "./loop.ts";
 import { Pond } from "./pond/Pond.tsx";
 import { River } from "./river/River.tsx";
+import { currentRoute, followRoute, type Route } from "./route.ts";
 
 const views: Record<ConceptId, (props: ConceptProps) => ReactElement> = { pond: Pond, board: Board, river: River };
-
-interface Route {
-  readonly concept: ConceptId;
-  readonly open: string | null;
-}
-
-/** This function reads the route from the hash of the address, for example `#pond/vex`. */
-function readRoute(): Route {
-  const [first, second] = location.hash.slice(1).split("/");
-  const concept = concepts.find((c) => c.id === first)?.id ?? "pond";
-  const open = second && itemById(second)?.kind === "site" ? second : null;
-  return { concept, open };
-}
 
 /** This function finds the card of an item in the pool, and gives its place on the screen and its corner radius. */
 function originOf(id: string): Origin | null {
@@ -39,18 +27,15 @@ function needsAll(route: Route): boolean {
 }
 
 export function App(): ReactElement {
-  const [route, setRoute] = useState(readRoute);
-  const [all, setAll] = useState(() => needsAll(readRoute()));
+  const [route, setRoute] = useState(currentRoute);
+  const [all, setAll] = useState(() => needsAll(route));
   const reduced = useReducedMotion();
 
   useEffect(() => {
-    const change = (): void => {
-      const next = readRoute();
-      setRoute(next);
+    return followRoute((next) => {
+      setRoute((now) => (now.concept === next.concept && now.open === next.open ? now : next));
       if (needsAll(next)) setAll(true);
-    };
-    addEventListener("hashchange", change);
-    return () => removeEventListener("hashchange", change);
+    });
   }, []);
 
   const open = useCallback(
