@@ -28,5 +28,16 @@
   },
   "sitePages": {
     "bareErrors": "fail"
+  },
+  "conventions": {
+    "rules": {
+      "follow-hash": {
+        "ignore": [
+          "packages/site/src/check-probe.ts",
+          "packages/site/src/moves.ts"
+        ],
+        "reason": "The probe of the site check runs in the page as the body of a function, with no import, and it reads the hash only to check the address after its own change. The redirect script of a moved site is plain text for a 404 page: it reads the hash one time and then leaves the page. The view of the site follows the hash with followRoute in src/route.ts."
+      }
+    }
   }
 }

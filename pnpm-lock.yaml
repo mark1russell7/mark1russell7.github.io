@@ -209,6 +209,9 @@ importers:
 
   packages/site:
     dependencies:
+      '@mark1russell7/site-pages':
+        specifier: ^0.9.9
+        version: 0.9.9(@types/react@19.3.3)(react@19.3.1)
       react:
         specifier: ^19.3.0
         version: 19.3.1
@@ -633,6 +636,10 @@ packages:
     resolution: {integrity: sha512-i43ZLUa2jfIqz3FHm89S226usUWvgQ2dw7Vf58oGifLDNOWdOZAJ7H6ULKeYPpZItKJQkLn97RKxfC53QTZw9w==}
     engines: {node: '>=22'}
 
+  '@mark1russell7/optional@1.8.0':
+    resolution: {integrity: sha512-0Da4pHtDY0l48eC9C8vUMd4ZSEqL7bCmpsIhu1SDLDInuKulgKor8AvsoJUwsF/zd7ccXZeIBHtB8lLNBp82IQ==}
+    engines: {node: '>=22.12'}
+
   '@mark1russell7/rigor-bench@0.3.37':
     resolution: {integrity: sha512-e0jAL4tpSzA9tC2U2f9FiC+IEygoukpsCgVcMJa+AFdaHjbOLykmCoGCaAzz5dR34hVdXTsDOj2EiLRSY3tAfQ==}
     engines: {node: '>=22'}
@@ -651,6 +658,19 @@ packages:
     resolution: {integrity: sha512-Vhc8rT8yuGbN+AniJjh0xF3BB3IwWqtfcOhZLYBuFyAgD+MfzImRHDvnH3jTn1qUEXcLYyv92TULjqQCSNSN+Q==}
     engines: {node: '>=22'}
 
+  '@mark1russell7/site-pages@0.9.9':
+    resolution: {integrity: sha512-eg8XaBdlVTlYPEWW0p4podKt9HCR3qIPL3hedkAS6pzBbPiVGP3gYBp0SD0DHUF3XJFVioqv7i6ivUdtOoZ5Hg==}
+    engines: {node: '>=22'}
+    hasBin: true
+    peerDependencies:
+      '@types/react': ^19.0.0
+      react: ^19.0.0
+    peerDependenciesMeta:
+      '@types/react':
+        optional: true
+      react:
+        optional: true
+
   '@mark1russell7/ste-lint@0.12.0':
     resolution: {integrity: sha512-zeD3SmwOtjOyM3BEfL2h1ltyU4BkYcZ4YoFgciHf/CgChaoCO74uUIjho3YKBC4agWrqiuQwrv91AvL3LeKu3g==}
     engines: {node: '>=22'}
@@ -663,6 +683,10 @@ packages:
 
   '@mark1russell7/text@0.0.39':
     resolution: {integrity: sha512-M/z7uBlAtOVNuBym/FLT6CUfun+09qH/c1pOBV/PZIBEYPvhhqG/ivCGzYK2qKDXdWILp6zsslJPVmsCCZ6mXg==}
+    engines: {node: '>=22.12'}
+
+  '@mark1russell7/text@0.0.40':
+    resolution: {integrity: sha512-YwqEX0rKmUx0FZxwn3iXZ1N9VLdpnnix8VTYAaRowHGalpP39bYttUARkUDxWepuI3tN6kmUa2IUwLfz5lXO2g==}
     engines: {node: '>=22.12'}
 
   '@oxc-project/types@0.160.0':
@@ -1553,6 +1577,8 @@ snapshots:
 
   '@mark1russell7/files@0.0.13': {}
 
+  '@mark1russell7/optional@1.8.0': {}
+
   '@mark1russell7/rigor-bench@0.3.37(esbuild@0.28.2)':
     dependencies:
       '@mark1russell7/rigor-generators': 0.2.10
@@ -1567,6 +1593,16 @@ snapshots:
     dependencies:
       '@mark1russell7/rigor-generators': 0.2.10
 
+  '@mark1russell7/site-pages@0.9.9(@types/react@19.3.3)(react@19.3.1)':
+    dependencies:
+      '@mark1russell7/files': 0.0.13
+      '@mark1russell7/optional': 1.8.0
+      '@mark1russell7/rigor-statistics': 0.2.44
+      '@mark1russell7/text': 0.0.40
+    optionalDependencies:
+      '@types/react': 19.3.3
+      react: 19.3.1
+
   '@mark1russell7/ste-lint@0.12.0':
     dependencies:
       '@mark1russell7/files': 0.0.13
@@ -1577,6 +1613,8 @@ snapshots:
       '@clack/prompts': 1.9.0
 
   '@mark1russell7/text@0.0.39': {}
+
+  '@mark1russell7/text@0.0.40': {}
 
   '@oxc-project/types@0.160.0': {}
 
