@@ -13,6 +13,7 @@
     "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.test.json"
   },
   "dependencies": {
+    "@mark1russell7/site-pages": "^0.9.9",
     "react": "^19.3.0",
     "react-dom": "^19.3.0"
   },
