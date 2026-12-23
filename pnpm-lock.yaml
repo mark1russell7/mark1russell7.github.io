@@ -190,13 +190,13 @@ importers:
         version: 0.70.1
       '@mark1russell7/cue':
         specifier: ^2.1.1
-        version: 2.1.6
+        version: 2.1.7
       '@mark1russell7/ste-lint':
         specifier: ^0.12.0
         version: 0.12.1
       '@mark1russell7/template-cli':
-        specifier: ^0.1.2
-        version: 0.1.18
+        specifier: ^0.2.0
+        version: 0.2.0
       '@vitest/coverage-v8':
         specifier: ^5.0.3
         version: 5.1.2(vitest@5.1.2)
@@ -221,13 +221,13 @@ importers:
     devDependencies:
       '@mark1russell7/cue':
         specifier: ^2.1.1
-        version: 2.1.6
+        version: 2.1.7
       '@mark1russell7/rigor-bench':
         specifier: ^0.3.1
         version: 0.3.38(esbuild@0.28.2)
       '@mark1russell7/text':
-        specifier: ^0.0.40
-        version: 0.0.40
+        specifier: ^0.0.45
+        version: 0.0.45
       '@types/node':
         specifier: ^26.6.4
         version: 26.6.12
@@ -627,8 +627,8 @@ packages:
     engines: {node: '>=22'}
     hasBin: true
 
-  '@mark1russell7/cue@2.1.6':
-    resolution: {integrity: sha512-msYQ8yMDaI0Q0sRPPpy+uzvZvXNaBbddbvkKtfTCFcklVdfgDFzjuIynbI0OQpJwZrmrnNT/vm20mYnf0bOCPg==}
+  '@mark1russell7/cue@2.1.7':
+    resolution: {integrity: sha512-DkiJOy9psB9Hw0q29zBk3tiyVG6ctBPl628+DCb6emBs0BUzBQ80Cg5rGQHNWV0D/wyswHCBQetF4ZAuiTJRLw==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -676,13 +676,17 @@ packages:
     engines: {node: '>=22'}
     hasBin: true
 
-  '@mark1russell7/template-cli@0.1.18':
-    resolution: {integrity: sha512-dFltiepqFAoaK5gOKtUM6ACQV35q0DL5qRcmSyAkDlT256IqGtrKWMYb2abwvWw1LiBCAUuZA8qiRlhxJMOUqg==}
+  '@mark1russell7/template-cli@0.2.0':
+    resolution: {integrity: sha512-Jyrbf3BslsR3O4UI08ccTOL65+AO/GJxCcn25oK87WcPJpSxxr+nT38WpYaClQS7dxpuPjff4wIsjkXd5BpveQ==}
     engines: {node: '>=22.12'}
     hasBin: true
 
   '@mark1russell7/text@0.0.40':
     resolution: {integrity: sha512-YwqEX0rKmUx0FZxwn3iXZ1N9VLdpnnix8VTYAaRowHGalpP39bYttUARkUDxWepuI3tN6kmUa2IUwLfz5lXO2g==}
+    engines: {node: '>=22.12'}
+
+  '@mark1russell7/text@0.0.45':
+    resolution: {integrity: sha512-eZy54Y0bd4k9AhQtsj5qqL34Sshvbs0xR8H6enJg8/lqcIiEGQiMhdYBUSfnyB/kJ2GqdOeCN8T4fDB4586NAw==}
     engines: {node: '>=22.12'}
 
   '@oxc-project/types@0.163.0':
@@ -1570,7 +1574,7 @@ snapshots:
       acorn: 8.19.2
       yaml: 2.9.1
 
-  '@mark1russell7/cue@2.1.6': {}
+  '@mark1russell7/cue@2.1.7': {}
 
   '@mark1russell7/files@0.0.13': {}
 
@@ -1606,11 +1610,13 @@ snapshots:
       '@mark1russell7/files': 0.0.13
       js-tokens: 10.0.3
 
-  '@mark1russell7/template-cli@0.1.18':
+  '@mark1russell7/template-cli@0.2.0':
     dependencies:
       '@clack/prompts': 1.9.0
 
   '@mark1russell7/text@0.0.40': {}
+
+  '@mark1russell7/text@0.0.45': {}
 
   '@oxc-project/types@0.163.0': {}
 
