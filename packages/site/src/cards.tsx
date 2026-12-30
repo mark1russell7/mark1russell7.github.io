@@ -136,9 +136,9 @@ export function SiteFrame(props: { site: Site; width: number; height: number; in
             draggable={false}
           />
         ) : social ? null : (
-          <span>{site.name}</span>
+          <span data-name={site.name} />
         )}
-        {exists === false ? <em>The site is on its way</em> : null}
+        {exists === false ? <><em>The site is on its way</em>{" "}</> : null}
       </div>
       {exists && live ? <LiveFrame site={site} width={width} height={height} interactive={interactive} /> : null}
     </div>
@@ -149,7 +149,7 @@ export function SiteFrame(props: { site: Site; width: number; height: number; in
 export function SiteCaption({ site, scale = 1 }: { site: Site; scale?: number }): ReactElement {
   return (
     <div className="caption" style={{ height: CAPTION_HEIGHT * scale, "--cs": scale } as CSSProperties}>
-      <strong>{site.name}</strong>
+      <strong>{site.name}</strong>{" "}
       <span>{site.tagline}</span>
     </div>
   );
@@ -385,7 +385,7 @@ function SiteCard(props: Parameters<typeof PlateCard>[0] & { site: Site; classNa
       style={style}
       data-id={site.id}
       draggable={false}
-      aria-label={`${site.name}: ${site.blurb}`}
+      aria-label={`${missing ? "The site is on its way. " : ""}${site.name} ${site.tagline}. ${site.blurb}`}
       {...live}
       onClick={(event) => {
         if (missing || !onOpen || event.metaKey || event.ctrlKey || event.shiftKey || event.button !== 0) return;

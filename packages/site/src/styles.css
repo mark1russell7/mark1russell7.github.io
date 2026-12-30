@@ -243,6 +243,10 @@ a {
   object-fit: cover;
 }
 
+.frame-poster span::before {
+  content: attr(data-name);
+}
+
 .frame-poster span {
   padding: 0 6cqi 8cqi;
   font-size: 7.5cqi;
