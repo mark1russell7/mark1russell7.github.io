@@ -31,7 +31,7 @@ jobs:
       security-events: write
       actions: read
     steps:
-      - uses: mark1russell7/template/.github/actions/security-scan@ef983fbe4e173dcea7eede3cde3bf02f105bb084 # main
+      - uses: mark1russell7/template/.github/actions/security-scan@ca945514a1cbabebc74d5382ae0dcc376ce54aee # main
 
   # The one check of this file that the ruleset of main names, next to CI OK (template CI.md, "The check of the
   # ruleset"). The scans stay out of ci.yml, because release.yml calls ci.yml with contents: read only.
