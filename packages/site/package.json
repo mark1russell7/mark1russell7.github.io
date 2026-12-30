@@ -18,9 +18,9 @@
     "react-dom": "^19.3.0"
   },
   "devDependencies": {
-    "@mark1russell7/cue": "^8.0.0",
+    "@mark1russell7/cue": "^9.0.0",
     "@mark1russell7/rigor-bench": "^0.5.3",
-    "@mark1russell7/text": "^0.0.52",
+    "@mark1russell7/text": "^0.2.0",
     "@types/node": "^26.6.4",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
